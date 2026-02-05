@@ -1,0 +1,72 @@
+@font-face {
+  font-family: alegreya;
+  src: url(../fonts/Alegreya-VariableFont_wght.woff2);
+}
+@font-face {
+  font-family: abel;
+  src: url(../fonts/Abel-Regular.woff2);
+}
+* {
+  margin: 0;
+  padding: 0;
+}
+img {
+  display: block;
+  width: 25%;
+}
+
+h1,
+h2 {
+  font-family: abel;
+}
+p {
+  font-family: alegreya;
+}
+
+header,
+footer {
+  height: 120px;
+  background-color: #ccc;
+}
+/* ******************************* */
+/* Margins */
+/* main {
+  margin: 1rem;
+} */
+/* h1 {
+  margin-bottom: 1.2rem;
+} */
+/* h2 {
+  margin-top: 1.2rem;
+  margin-bottom: 0.5rem;
+} */
+/* p {
+  margin: 0 0 0.7rem 0;
+} */
+/* section {
+  width: 70ch;
+  margin: 0 auto;
+} */
+/* ******************************* */
+/* Paddings */
+/* header {
+  padding: 1rem;
+} */
+/* p {
+  background-color: antiquewhite;
+  margin-bottom: 1rem;
+} */
+
+/* andet */
+/* ul {
+  list-style: none;
+} */
+/* section {
+  padding: 1rem;
+} */
+p {
+  /* letter-spacing: 1px; */
+  /* word-spacing: 0.2rem; */
+  /* line-height: 1.4rem; */
+  /* text-wrap: balance; */
+}
